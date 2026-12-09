@@ -1,0 +1,212 @@
+{
+  "Kothamangalam → Perumbavoor → Aluva → Kayamkulam": [
+    {
+      "label": "Optimized",
+      "km": 154.0,
+      "minutes": 185,
+      "adjusted": 204,
+      "indices": {
+        "road": 35,
+        "surface": 28,
+        "terrain": 25
+      }
+    },
+    {
+      "label": "Alternative (1)",
+      "km": 177.1,
+      "minutes": 213,
+      "adjusted": 231,
+      "indices": {
+        "road": 45,
+        "surface": 40,
+        "terrain": 55
+      }
+    },
+    {
+      "label": "Alternative (2)",
+      "km": 192.5,
+      "minutes": 231,
+      "adjusted": 259,
+      "indices": {
+        "road": 50,
+        "surface": 45,
+        "terrain": 60
+      }
+    }
+  ],
+  "Kalady → Aluva → Ernakulam → Kothamangalam": [
+    {
+      "label": "Optimized",
+      "km": 84.2,
+      "minutes": 101,
+      "adjusted": 111,
+      "indices": {
+        "road": 35,
+        "surface": 28,
+        "terrain": 25
+      }
+    },
+    {
+      "label": "Alternative (1)",
+      "km": 96.8,
+      "minutes": 116,
+      "adjusted": 126,
+      "indices": {
+        "road": 45,
+        "surface": 40,
+        "terrain": 55
+      }
+    },
+    {
+      "label": "Alternative (2)",
+      "km": 105.2,
+      "minutes": 126,
+      "adjusted": 141,
+      "indices": {
+        "road": 50,
+        "surface": 45,
+        "terrain": 60
+      }
+    }
+  ],
+  "Kalamaseery → Aluva → Kalady → Perumbavoor → Kothamangalam": [
+    {
+      "label": "Optimized",
+      "km": 42.4,
+      "minutes": 51,
+      "adjusted": 56,
+      "indices": {
+        "road": 35,
+        "surface": 28,
+        "terrain": 25
+      }
+    },
+    {
+      "label": "Alternative (1)",
+      "km": 48.8,
+      "minutes": 59,
+      "adjusted": 64,
+      "indices": {
+        "road": 45,
+        "surface": 40,
+        "terrain": 55
+      }
+    },
+    {
+      "label": "Alternative (2)",
+      "km": 53.0,
+      "minutes": 64,
+      "adjusted": 71,
+      "indices": {
+        "road": 50,
+        "surface": 45,
+        "terrain": 60
+      }
+    }
+  ],
+  "Kothamangalam → Perumbavoor → Kalady → Aluva": [
+    {
+      "label": "Optimized",
+      "km": 38.8,
+      "minutes": 47,
+      "adjusted": 52,
+      "indices": {
+        "road": 35,
+        "surface": 28,
+        "terrain": 25
+      }
+    },
+    {
+      "label": "Alternative (1)",
+      "km": 44.6,
+      "minutes": 54,
+      "adjusted": 59,
+      "indices": {
+        "road": 45,
+        "surface": 40,
+        "terrain": 55
+      }
+    },
+    {
+      "label": "Alternative (2)",
+      "km": 48.4,
+      "minutes": 59,
+      "adjusted": 66,
+      "indices": {
+        "road": 50,
+        "surface": 45,
+        "terrain": 60
+      }
+    }
+  ],
+  "Kalamaseery → Aluva → Kalady → Perumbavoor": [
+    {
+      "label": "Optimized",
+      "km": 28.4,
+      "minutes": 34,
+      "adjusted": 37,
+      "indices": {
+        "road": 35,
+        "surface": 28,
+        "terrain": 25
+      }
+    },
+    {
+      "label": "Alternative (1)",
+      "km": 32.6,
+      "minutes": 39,
+      "adjusted": 43,
+      "indices": {
+        "road": 45,
+        "surface": 40,
+        "terrain": 55
+      }
+    },
+    {
+      "label": "Alternative (2)",
+      "km": 35.4,
+      "minutes": 43,
+      "adjusted": 48,
+      "indices": {
+        "road": 50,
+        "surface": 45,
+        "terrain": 60
+      }
+    }
+  ],
+  "Ernakulam → Aluva → Perumbavoor → Kothamangalam": [
+    {
+      "label": "Optimized",
+      "km": 53.4,
+      "minutes": 64,
+      "adjusted": 70,
+      "indices": {
+        "road": 35,
+        "surface": 28,
+        "terrain": 25
+      }
+    },
+    {
+      "label": "Alternative (1)",
+      "km": 61.4,
+      "minutes": 74,
+      "adjusted": 80,
+      "indices": {
+        "road": 45,
+        "surface": 40,
+        "terrain": 55
+      }
+    },
+    {
+      "label": "Alternative (2)",
+      "km": 66.7,
+      "minutes": 80,
+      "adjusted": 90,
+      "indices": {
+        "road": 50,
+        "surface": 45,
+        "terrain": 60
+      }
+    }
+  ]
+}

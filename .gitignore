@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+**/.env
+backend_yathra/.env
+db.sqlite3
+backend/__pycache__/
+backend/venv/
+backend/.env
+backend/db.sqlite3
+
+# Flutter/Dart
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+yathra_kerala_app/.dart_tool/
+yathra_kerala_app/build/
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.packages
+node_modules/
+**/node_modules/
+
+# IDEs
+.idea/
+*.iml
+*.iws
+.vscode/
+
+# Logs
+*.log
+frontend/build_log.txt
+frontend/build_error.log
+frontend/build_error.txt
+frontend/flutter_01.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Binaries / Large files
+*.apk
+
+# Independent Projects
+fitness_tracker/
+
+backend_yathra/bus_schedule.sqlite3*

@@ -1,0 +1,518 @@
+{
+  "Kasaragod": {
+    "name": "Kāsaragod",
+    "district": "Kasargod District",
+    "lat": 12.49838,
+    "lng": 74.98959,
+    "geonames_id": 1267616
+  },
+  "Kanhangad": {
+    "name": "Kanhangad",
+    "district": "Kasargod District",
+    "lat": 12.30814,
+    "lng": 75.10632,
+    "geonames_id": 1268015
+  },
+  "Nileshwar": {
+    "name": "Nīlēshwar",
+    "district": "Kasargod District",
+    "lat": 12.25953,
+    "lng": 75.1352,
+    "geonames_id": 1261394
+  },
+  "Bekal": {
+    "name": "Bekal",
+    "district": "Kasargod District",
+    "lat": 12.39647,
+    "lng": 75.03508,
+    "geonames_id": 1276583
+  },
+  "Kumbla": {
+    "name": "Kumbla",
+    "district": "Kasargod District",
+    "lat": 12.59097,
+    "lng": 74.94449,
+    "geonames_id": 1265669
+  },
+  "Uppala": {
+    "name": "Uppala",
+    "district": "Kasargod District",
+    "lat": 12.68436,
+    "lng": 74.90068,
+    "geonames_id": 1253730
+  },
+  "Kannur": {
+    "name": "Kannur",
+    "district": "Kannur district",
+    "lat": 11.86752,
+    "lng": 75.35763,
+    "geonames_id": 1274987
+  },
+  "Thalassery": {
+    "name": "Thalassery",
+    "district": "Kannur district",
+    "lat": 11.74811,
+    "lng": 75.4929,
+    "geonames_id": 1254780
+  },
+  "Payyanur": {
+    "name": "Payyanur",
+    "district": "Kannur district",
+    "lat": 12.0935,
+    "lng": 75.20249,
+    "geonames_id": 1259994
+  },
+  "Taliparamba": {
+    "name": "Taliparamba",
+    "district": "Kannur district",
+    "lat": 12.04161,
+    "lng": 75.35927,
+    "geonames_id": 1255121
+  },
+  "Iritty": {
+    "name": "Iritty",
+    "district": "Kannur district",
+    "lat": 11.98988,
+    "lng": 75.67143,
+    "geonames_id": 1269692
+  },
+  "Kozhikode": {
+    "name": "Kozhikode",
+    "district": "Kozhikode",
+    "lat": 11.24802,
+    "lng": 75.7804,
+    "geonames_id": 1265873
+  },
+  "Mananthavady": {
+    "name": "Mananthavady",
+    "district": "Wayanad district",
+    "lat": 11.8032,
+    "lng": 76.00451,
+    "geonames_id": 1263959
+  },
+  "Malappuram": {
+    "name": "Malappuram",
+    "district": "Malappuram",
+    "lat": 11.04199,
+    "lng": 76.08154,
+    "geonames_id": 1264154
+  },
+  "Palakkad": {
+    "name": "Palakkad",
+    "district": "Palakkad",
+    "lat": 10.77319,
+    "lng": 76.65366,
+    "geonames_id": 1260728
+  },
+  "Thrissur": {
+    "name": "Thrissur",
+    "district": "Thrissur",
+    "lat": 10.51667,
+    "lng": 76.21667,
+    "geonames_id": 1254187
+  },
+  "Ernakulam": {
+    "name": "Ernākulam",
+    "district": "Ernakulam District",
+    "lat": 9.96714,
+    "lng": 76.29036,
+    "geonames_id": 1272018
+  },
+  "Kochi": {
+    "name": "Kochi",
+    "district": "Ernakulam District",
+    "lat": 9.93988,
+    "lng": 76.26022,
+    "geonames_id": 1273874
+  },
+  "Thodupuzha": {
+    "name": "Thodupuzha",
+    "district": "Idukki district",
+    "lat": 9.89394,
+    "lng": 76.72216,
+    "geonames_id": 9072827
+  },
+  "Kottayam": {
+    "name": "Kottayam",
+    "district": "Kottayam",
+    "lat": 9.58692,
+    "lng": 76.52132,
+    "geonames_id": 1265911
+  },
+  "Alappuzha": {
+    "name": "Alappuzha",
+    "district": "Alleppey District",
+    "lat": 9.49004,
+    "lng": 76.3264,
+    "geonames_id": 1278985
+  },
+  "Pathanamthitta": {
+    "name": "Pathanāmthitta",
+    "district": "Pathanamthitta",
+    "lat": 9.26667,
+    "lng": 76.78333,
+    "geonames_id": 1260138
+  },
+  "Kollam": {
+    "name": "Kollam",
+    "district": "Kollam",
+    "lat": 8.88113,
+    "lng": 76.58469,
+    "geonames_id": 1259091
+  },
+  "Thiruvananthapuram": {
+    "name": "Thiruvananthapuram",
+    "district": "Thiruvananthapuram",
+    "lat": 8.4855,
+    "lng": 76.94924,
+    "geonames_id": 1254163
+  },
+  "Kappad": {
+    "name": "Kappad",
+    "district": "Kannur District",
+    "lat": 11.89577,
+    "lng": 75.42927
+  },
+  "Kudukkamotta": {
+    "name": "Kudukkamotta",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Mowanchery": {
+    "name": "Mowanchery",
+    "district": "Kannur District",
+    "lat": 11.89984,
+    "lng": 75.44685
+  },
+  "Therur": {
+    "name": "Therur",
+    "district": "Kannur District",
+    "lat": 11.93548,
+    "lng": 75.53397
+  },
+  "Edayannur": {
+    "name": "Edayannur",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Koodali": {
+    "name": "Koodali",
+    "district": "Kannur District",
+    "lat": 11.91922,
+    "lng": 75.46553
+  },
+  "Panayathamparamba": {
+    "name": "Panayathamparamba",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Pazhassi": {
+    "name": "Pazhassi",
+    "district": "Kannur District",
+    "lat": 11.95346,
+    "lng": 75.59957
+  },
+  "Illambha": {
+    "name": "Illambha",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Kanhirode": {
+    "name": "Kanhirode",
+    "district": "Kannur District",
+    "lat": 11.90351,
+    "lng": 75.46639
+  },
+  "Peralassery": {
+    "name": "Peralassery",
+    "district": "Kannur District",
+    "lat": 11.8326,
+    "lng": 75.4818
+  },
+  "Mavilayi": {
+    "name": "Mavilayi",
+    "district": "Kannur District",
+    "lat": 11.8343,
+    "lng": 75.4643
+  },
+  "Paduvilayi": {
+    "name": "Paduvilayi",
+    "district": "Kannur District",
+    "lat": 11.86538,
+    "lng": 75.5194
+  },
+  "Mangaluru": {
+    "name": "Mangaluru",
+    "district": "Outstation",
+    "lat": 12.868,
+    "lng": 74.84269
+  },
+  "Kudiyanmala": {
+    "name": "Kudiyanmala",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Balussery": {
+    "name": "Balussery",
+    "district": "Outstation",
+    "lat": 11.4714,
+    "lng": 75.81565
+  },
+  "Parassinikkadavu": {
+    "name": "Parassinikkadavu",
+    "district": "Kannur District",
+    "lat": 11.98765,
+    "lng": 75.39577
+  },
+  "Virajpet": {
+    "name": "Virajpet",
+    "district": "Outstation",
+    "lat": 12.1969,
+    "lng": 75.8025
+  },
+  "Mayyil": {
+    "name": "Mayyil",
+    "district": "Kannur District",
+    "lat": 11.91589,
+    "lng": 75.36166
+  },
+  "Cherupuzha": {
+    "name": "Cherupuzha",
+    "district": "Kannur District",
+    "lat": 12.1391,
+    "lng": 75.22108
+  },
+  "Iritty - Aralam": {
+    "name": "Iritty - Aralam",
+    "district": "Kannur District",
+    "lat": 11.96566,
+    "lng": 75.78105
+  },
+  "Therandi": {
+    "name": "Therandi",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Varamkadavu": {
+    "name": "Varamkadavu",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Paithalmala": {
+    "name": "Paithalmala",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Parassini - Virajpet": {
+    "name": "Parassini - Virajpet",
+    "district": "Kannur District",
+    "lat": 11.98765,
+    "lng": 75.39577
+  },
+  "Ooty": {
+    "name": "Ooty",
+    "district": "Outstation",
+    "lat": 11.41186,
+    "lng": 76.7102
+  },
+  "Bengaluru": {
+    "name": "Bengaluru",
+    "district": "Outstation",
+    "lat": 12.97675,
+    "lng": 77.57528
+  },
+  "Elayavoor": {
+    "name": "Elayavoor",
+    "district": "Kannur District",
+    "lat": 11.88908,
+    "lng": 75.40117
+  },
+  "Chandanakampara": {
+    "name": "Chandanakampara",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Mysuru": {
+    "name": "Mysuru",
+    "district": "Outstation",
+    "lat": 12.30844,
+    "lng": 76.65393
+  },
+  "Koothuparamba": {
+    "name": "Koothuparamba",
+    "district": "Kannur District",
+    "lat": 11.86069,
+    "lng": 75.41354
+  },
+  "Valiyavelicham": {
+    "name": "Valiyavelicham",
+    "district": "Kannur District",
+    "lat": 11.81072,
+    "lng": 75.58943
+  },
+  "Payyavoor": {
+    "name": "Payyavoor",
+    "district": "Kannur District",
+    "lat": 12.06062,
+    "lng": 75.58468
+  },
+  "Mattannur (Airport)": {
+    "name": "Mattannur (Airport)",
+    "district": "Kannur District",
+    "lat": 11.87146,
+    "lng": 75.39607
+  },
+  "Koyyode": {
+    "name": "Koyyode",
+    "district": "Kannur District",
+    "lat": 11.85224,
+    "lng": 75.43738
+  },
+  "Keezhpally": {
+    "name": "Keezhpally",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Cheekkad": {
+    "name": "Cheekkad",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Puducherry": {
+    "name": "Puducherry",
+    "district": "Outstation",
+    "lat": 11.93411,
+    "lng": 79.80804
+  },
+  "Madurai": {
+    "name": "Madurai",
+    "district": "Outstation",
+    "lat": 9.92013,
+    "lng": 78.11088
+  },
+  "Railway Station": {
+    "name": "Railway Station",
+    "district": "Kannur District",
+    "lat": 11.87659,
+    "lng": 75.36179
+  },
+  "Ezhimala": {
+    "name": "Ezhimala",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Ramanthali": {
+    "name": "Ramanthali",
+    "district": "Kannur District",
+    "lat": 12.0632,
+    "lng": 75.19597
+  },
+  "Perumba": {
+    "name": "Perumba",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Pilathara": {
+    "name": "Pilathara",
+    "district": "Kannur District",
+    "lat": 12.091,
+    "lng": 75.26806
+  },
+  "Pariyaram Medical College": {
+    "name": "Pariyaram Medical College",
+    "district": "Kannur District",
+    "lat": 12.06154,
+    "lng": 75.32542
+  },
+  "SN College": {
+    "name": "SN College",
+    "district": "Kannur District",
+    "lat": 11.855,
+    "lng": 75.39308
+  },
+  "Nada": {
+    "name": "Nada",
+    "district": "Kannur District",
+    "lat": 11.87491,
+    "lng": 75.37451
+  },
+  "Kadachira": {
+    "name": "Kadachira",
+    "district": "Kannur District",
+    "lat": 11.83652,
+    "lng": 75.44722
+  },
+  "Mambaram": {
+    "name": "Mambaram",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Peravoor": {
+    "name": "Peravoor",
+    "district": "Kannur District",
+    "lat": 11.97381,
+    "lng": 75.68537
+  },
+  "Boys Town": {
+    "name": "Boys Town",
+    "district": "Kannur District",
+    "lat": 11.76465,
+    "lng": 75.86359
+  },
+  "City Center": {
+    "name": "City Center",
+    "district": "Kannur District",
+    "lat": 11.86867,
+    "lng": 75.3667
+  },
+  "Chuzhali": {
+    "name": "Chuzhali",
+    "district": "Kannur District",
+    "lat": 12.0723,
+    "lng": 75.45898
+  },
+  "Eranholi": {
+    "name": "Eranholi",
+    "district": "Kannur District",
+    "lat": 11.7781,
+    "lng": 75.51782
+  },
+  "Kadirur": {
+    "name": "Kadirur",
+    "district": "Kannur District",
+    "lat": 11.7853,
+    "lng": 75.5321
+  },
+  "Pinarayi": {
+    "name": "Pinarayi",
+    "district": "Kannur District",
+    "lat": 11.8269,
+    "lng": 75.47717
+  },
+  "Oduvalithattu": {
+    "name": "Oduvalithattu",
+    "district": "Kannur District",
+    "lat": 11.87199,
+    "lng": 75.37908
+  },
+  "Naduvil": {
+    "name": "Naduvil",
+    "district": "Kannur District",
+    "lat": 12.14471,
+    "lng": 75.50545
+  }
+}
